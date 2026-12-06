@@ -3,3 +3,4 @@ aiohttp
 httpx
 pypdf
 playwright
+python-dotenv
